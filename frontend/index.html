@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typhoon2 AI Chat</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Marked.js for Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="logo-area">
+                    <div class="model-avatar">
+                        <i class="ph ph-wind"></i>
+                    </div>
+                    <div>
+                        <h1>Typhoon2 8B</h1>
+                        <p class="status"><span class="status-dot"></span> Local Server Active</p>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="icon-btn" id="themeToggle" title="Toggle Theme">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <button class="icon-btn" id="clearChatBtn" title="Clear Chat">
+                        <i class="ph ph-trash"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Chat History -->
+        <main class="chat-history" id="chatHistory">
+            <!-- Welcome Message -->
+            <div class="message system-message">
+                <div class="system-message-content">
+                    <i class="ph ph-sparkle"></i>
+                    <p>สวัสดีครับ! ฉันคือโมเดล <strong>Typhoon2 8B</strong> จาก SCB10X รันอยู่บนเครื่องของคุณโดยตรง ปลอดภัย 100% มีอะไรให้ฉันช่วยไหมครับ?</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Input Area -->
+        <footer class="chat-input-area">
+            <form id="chatForm" class="input-form">
+                <div class="input-wrapper">
+                    <textarea 
+                        id="userInput" 
+                        placeholder="พิมพ์ข้อความของคุณที่นี่... (Shift + Enter เพื่อขึ้นบรรทัดใหม่)" 
+                        rows="1" 
+                    ></textarea>
+                    <button type="submit" id="sendBtn" class="send-btn" disabled>
+                        <i class="ph ph-paper-plane-right"></i>
+                    </button>
+                </div>
+            </form>
+            <p class="footer-note">AI สามารถสร้างข้อมูลที่ไม่ถูกต้องได้ โปรดตรวจสอบความถูกต้องด้วยตนเอง</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
